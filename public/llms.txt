@@ -1,0 +1,27 @@
+# 連ね継ぐ
+
+> 新幹線からブルートレイン、私鉄の名車まで。いま走らせたいNゲージを、車種・鉄道会社・実車の年代で横断するキュレーションサイト。KATO・TOMIXの全製品名簿つき。
+
+- 公開URL: https://ngauge.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://ngauge.napoblog.com/)
+- [製品一覧(実車の年代・カテゴリ・鉄道会社・推し度で絞り込み)](https://ngauge.napoblog.com/kits)
+- [年表(製品の発売年順)](https://ngauge.napoblog.com/timeline)
+- [車種ガイド](https://ngauge.napoblog.com/guide)
+- [全製品名簿(カテゴリ別・年別)](https://ngauge.napoblog.com/catalog)
+- [特集](https://ngauge.napoblog.com/posts)
+- [検索](https://ngauge.napoblog.com/search)
+- [このサイトについて](https://ngauge.napoblog.com/pages/about)
+- [プライバシーポリシー](https://ngauge.napoblog.com/privacy)
+
+## 機械可読データ
+
+- [サイトマップ](https://ngauge.napoblog.com/sitemap.xml)
+- [RSSフィード](https://ngauge.napoblog.com/rss.xml)
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
